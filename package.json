@@ -14,7 +14,7 @@
     "@iconify-json/tabler": "^1.2.38",
     "@oddbird/css-anchor-positioning": "^0.10.2",
     "@tailwindcss/vite": "^4.3.3",
-    "astro": "^7.3.2",
+    "astro": "^7.4.7",
     "astro-icon": "^1.2.0",
     "astrobook": "^0.13.3",
     "interestfor": "^1.0.8",
@@ -23,6 +23,7 @@
     "sharp": "^0.35.5"
   },
   "devDependencies": {
+    "esbuild": "^0.28.2",
     "prettier": "^3.9.6",
     "prettier-plugin-astro": "^1.0.0"
   }
